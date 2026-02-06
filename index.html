@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ENX — Кастомные чары</title>
+    <link rel="icon" type="image/png" href="https://i.postimg.cc/HsL3kMrg/simple-castle-pixel-art-style-47.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        /* Принудительно делаем всё видимым без JS */
+        .reveal {
+            opacity: 1 !important;
+            transform: none !important;
+            visibility: visible !important;
+        }
+
+        /* Твой основной стиль (заменяет style.css, если его нет) */
+        :root {
+            --primary: #00FFAA;
+            --bg: #0d0d0d;
+            --card-bg: #151515;
+            --text: #ffffff;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .hero { text-align: center; padding: 60px 0; }
+
+        .logo { display: flex; align-items: center; justify-content: center; gap: 15px; margin-bottom: 20px; }
+        .logo-img { height: 50px; border-radius: 50%; border: 2px solid var(--primary); }
+        .brand-name { font-size: 24px; font-weight: bold; color: var(--primary); }
+
+        h1 { font-size: 3.5rem; margin-bottom: 20px; letter-spacing: -2px; }
+        .highlight { color: var(--primary); text-shadow: 0 0 15px rgba(0, 255, 170, 0.3); }
+
+        .description { font-size: 1.2rem; color: #aaa; max-width: 700px; margin: 0 auto 40px; }
+
+        .btn-group { display: flex; justify-content: center; gap: 20px; margin-bottom: 40px; }
+        .btn { padding: 15px 30px; border-radius: 10px; text-decoration: none; font-weight: bold; transition: 0.3s; }
+        .btn-primary { background: var(--primary); color: #000; }
+        .btn-secondary { background: #222; color: #fff; border: 1px solid #333; }
+        .btn:hover { transform: translateY(-3px); box-shadow: 0 5px 15px rgba(0, 255, 170, 0.2); }
+
+        .features-box { background: var(--card-bg); padding: 30px; border-radius: 20px; border: 1px solid #222; text-align: left; }
+        .features-list { list-style: none; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+        .features-list li::before { content: "✔"; color: var(--primary); margin-right: 10px; font-weight: bold; }
+
+        .stats-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 50px; }
+        .stat-card { background: var(--card-bg); padding: 25px; border-radius: 20px; border: 1px solid #222; }
+        .stat-value { font-size: 2rem; color: var(--primary); font-weight: bold; display: block; }
+
+        footer { margin-top: 80px; padding: 40px 0; border-top: 1px solid #222; text-align: center; color: #555; }
+        
+        @media (max-width: 600px) {
+            h1 { font-size: 2.5rem; }
+            .features-list { grid-template-columns: 1fr; }
+            .btn-group { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <div class="container">
+            <div class="logo">
+                <img src="https://i.postimg.cc/HsL3kMrg/simple-castle-pixel-art-style-47.png" class="logo-img">
+                <span class="brand-name">FrizeDev</span>
+            </div>
+
+            <h1 class="main-title">
+                Уникальные чары<br>
+                <span class="highlight">нового поколения</span>
+            </h1>
+            
+            <p class="description">
+                Уникальная механика <b>ENX</b> от опытного разработчика! 
+                Наши чары (Бульдозер, Магнит и др.) идеально подойдут для любого сервера!
+            </p>
+            
+            <div class="btn-group">
+                <a href="https://docs.google.com/uc?export=download&id=155AtbU_0L714NksxDabn4MvN_5g58dgQ" class="btn btn-primary">
+                    СКАЧАТЬ ПЛАГИН <span>→</span>
+                </a>
+                <a href="#stats-anchor" class="btn btn-secondary">
+                    СТАТИСТИКА <span>⭣</span>
+                </a>
+            </div>
+
+            <h2 style="margin-top: 60px;">Особенности</h2>
+            <div class="features-box">
+                <ul class="features-list">
+                    <li>Бульдозер 3х3.</li>
+                    <li>Авто-плавка ресурсов.</li>
+                    <li>Моментальный Магнит.</li>
+                    <li>Добыча спавнеров.</li>
+                    <li>Поддержка HEX цветов.</li>
+                    <li>Полная защита от грифа.</li>
+                    <li>Нулевая нагрузка на CPU.</li>
+                    <li>Работа на 1.16.5 - 1.21.x.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="stats-anchor" class="container">
+        <div class="stats-grid">
+            <div class="stat-card">
+                <span class="stat-value">v2.2</span>
+                <span>Текущая версия</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-value" style="color: #00FFAA;">STABLE</span>
+                <span>Статус плагина</span>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 FʀɪᴢᴇDᴇᴠ • Все системы онлайн</p>
+        <div style="display:flex; justify-content:center; gap:20px; margin-top:10px;">
+            <a href="https://t.me/frizedev" style="color:var(--primary); text-decoration:none;">Telegram</a>
+            <a href="https://discord.gg/uZXr94zXk9" style="color:var(--primary); text-decoration:none;">Discord</a>
+        </div>
+    </footer>
+
+</body>
+</html>
